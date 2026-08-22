@@ -1,0 +1,6 @@
+@EmployeeApiWithMongoDB_HostAddress = http://localhost:5008
+
+GET {{EmployeeApiWithMongoDB_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
